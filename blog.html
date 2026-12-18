@@ -1,0 +1,32 @@
+---
+layout: page
+nav: blog
+title: 博客
+subtitle: 关于代码、工具与海边的笔记。慢一点写，也慢一点读。
+eyebrow: Logbook
+---
+
+<section class="blog-list reveal">
+  {% for post in site.posts %}
+  <article class="post-card">
+    <div class="post-card-date">
+      <span class="d">{{ post.date | date: "%d" }}</span>
+      <span class="m">{{ post.date | date: "%Y.%m" }}</span>
+    </div>
+    <div class="post-card-body">
+      <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+      <p>{{ post.excerpt | strip_html | normalize_whitespace | truncate: 110 }}</p>
+      {% if post.tags.size > 0 %}
+      <div class="post-card-tags">
+        {% for tag in post.tags %}<span class="tag">{{ tag }}</span>{% endfor %}
+      </div>
+      {% endif %}
+    </div>
+    <span class="post-card-arrow" aria-hidden="true">→</span>
+  </article>
+  {% endfor %}
+</section>
+
+{% if site.posts.size == 0 %}
+<p class="blog-empty">还没有文章，海面很平静。</p>
+{% endif %}

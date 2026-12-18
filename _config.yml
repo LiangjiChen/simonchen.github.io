@@ -1,1 +1,24 @@
-theme: jekyll-theme-cayman
+title: Simon Chen
+tagline: 在代码与海之间，慢慢往下潜
+description: Simon Chen 的个人网站 —— 个人介绍、工具箱、博客与生活记录
+author: Simon Chen
+
+timezone: Asia/Shanghai
+
+# 本仓库为项目站点，地址为 https://liangjichen.github.io/simonchen.github.io/
+# 若之后改为用户主页（xxx.github.io）或绑定自定义域名，请把 baseurl 改为 ""
+url: "https://liangjichen.github.io"
+baseurl: "/simonchen.github.io"
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      permalink: /blog/:year/:title/
+
+markdown: kramdown
+exclude:
+  - .trae
+  - README.md

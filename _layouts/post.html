@@ -1,0 +1,45 @@
+---
+layout: default
+---
+<article class="post container">
+  <header class="post-head">
+    <a class="back-link" href="{{ '/blog.html' | relative_url }}">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      返回博客
+    </a>
+    <h1 class="post-title">{{ page.title }}</h1>
+    <p class="post-meta">
+      <time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: "%Y 年 %m 月 %d 日" }}</time>
+      <span class="dot">·</span>
+      <span>约 {{ page.content | strip_html | strip | size | divided_by: 350 | plus: 1 }} 分钟阅读</span>
+    </p>
+    {% if page.tags.size > 0 %}
+    <ul class="post-tags">
+      {% for tag in page.tags %}<li class="tag">{{ tag }}</li>{% endfor %}
+    </ul>
+    {% endif %}
+  </header>
+
+  <div class="prose reveal">
+    {{ content }}
+  </div>
+
+  <nav class="post-nav" aria-label="文章导航">
+    {% if page.previous %}
+    <a class="post-nav-link prev" href="{{ page.previous.url | relative_url }}">
+      <span class="post-nav-label">上一篇</span>
+      <strong>{{ page.previous.title }}</strong>
+    </a>
+    {% endif %}
+    {% if page.next %}
+    <a class="post-nav-link next" href="{{ page.next.url | relative_url }}">
+      <span class="post-nav-label">下一篇</span>
+      <strong>{{ page.next.title }}</strong>
+    </a>
+    {% endif %}
+  </nav>
+
+  <p class="post-end">
+    <a class="back-link" href="{{ '/blog.html' | relative_url }}">回到全部文章</a>
+  </p>
+</article>
