@@ -2,150 +2,150 @@
 layout: page
 nav: toolbox
 title: 工具箱
-subtitle: 我日常带在身边的工具，像潜水前检查的那几件装备。
+subtitle: 做船体、跑仿真、写代码时会用到的工具，像出海前检查的那几件装备。
 eyebrow: Toolbox
 ---
 
 <div class="toolbar reveal" data-filters role="group" aria-label="按类别筛选工具">
   <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">全部</button>
-  <button class="filter-btn" type="button" data-filter="dev" aria-pressed="false">开发</button>
-  <button class="filter-btn" type="button" data-filter="design" aria-pressed="false">设计</button>
-  <button class="filter-btn" type="button" data-filter="ai" aria-pressed="false">AI</button>
-  <button class="filter-btn" type="button" data-filter="productivity" aria-pressed="false">效率</button>
+  <button class="filter-btn" type="button" data-filter="cad" aria-pressed="false">设计建模</button>
+  <button class="filter-btn" type="button" data-filter="sim" aria-pressed="false">仿真计算</button>
+  <button class="filter-btn" type="button" data-filter="code" aria-pressed="false">编程</button>
+  <button class="filter-btn" type="button" data-filter="ref" aria-pressed="false">资料效率</button>
   <span class="toolbar-count">共 <strong data-count>12</strong> 个</span>
 </div>
 
-<!-- 替换：增删工具卡片，data-category 决定分类（dev / design / ai / productivity） -->
+<!-- 替换：增删工具卡片，data-category 决定分类（cad / sim / code / ref） -->
 <div class="tool-grid reveal">
-  <article class="tool-card" data-category="dev">
+  <article class="tool-card" data-category="cad">
     <div class="tool-icon">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 16h18l-3 4H6l-3-4z"/><path d="M7 16V9h10v7"/><path d="M12 9V5"/></svg>
     </div>
     <div class="tool-body">
-      <h3>VS Code <span class="tool-badge">开发</span></h3>
-      <p>主力编辑器，插件装得不多，但每一个都常用。</p>
-      <a class="tool-link" href="https://code.visualstudio.com" target="_blank" rel="noopener">访问 ↗</a>
+      <h3>Maxsurf <span class="tool-badge">设计建模</span></h3>
+      <p>船体线型设计与稳性校核，课程设计通常从这里开始。</p>
+      <a class="tool-link" href="https://www.bentley.com/software/maxsurf/" target="_blank" rel="noopener">访问 ↗</a>
     </div>
   </article>
 
-  <article class="tool-card" data-category="dev">
-    <div class="tool-icon">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>
-    </div>
-    <div class="tool-body">
-      <h3>iTerm2 <span class="tool-badge">开发</span></h3>
-      <p>分屏、快捷键与主题，命令行是每天待得最久的地方。</p>
-      <a class="tool-link" href="https://iterm2.com" target="_blank" rel="noopener">访问 ↗</a>
-    </div>
-  </article>
-
-  <article class="tool-card" data-category="dev">
+  <article class="tool-card" data-category="cad">
     <div class="tool-icon">
       <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9L12 3z"/><path d="M4 7.5l8 4.5 8-4.5M12 12v9"/></svg>
     </div>
     <div class="tool-body">
-      <h3>Docker <span class="tool-badge">开发</span></h3>
-      <p>让「在我机器上是好的」这句话彻底消失。</p>
-      <a class="tool-link" href="https://www.docker.com" target="_blank" rel="noopener">访问 ↗</a>
+      <h3>Rhino + Orca3D <span class="tool-badge">设计建模</span></h3>
+      <p>曲面建模与船舶插件，适合在方案阶段反复推敲线型。</p>
+      <a class="tool-link" href="https://www.rhino3d.com" target="_blank" rel="noopener">访问 ↗</a>
     </div>
   </article>
 
-  <article class="tool-card" data-category="design">
+  <article class="tool-card" data-category="cad">
     <div class="tool-icon">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="7" r="3.4"/><circle cx="15" cy="7" r="3.4"/><circle cx="9" cy="13" r="3.4"/><circle cx="15" cy="13" r="3.4"/><circle cx="9" cy="19" r="3.4"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20L20 4"/><path d="M8 8l2 2M12 4l2 2M4 12l2 2"/></svg>
     </div>
     <div class="tool-body">
-      <h3>Figma <span class="tool-badge">设计</span></h3>
-      <p>画界面、做原型，也用来和设计师对同一个画面。</p>
-      <a class="tool-link" href="https://www.figma.com" target="_blank" rel="noopener">访问 ↗</a>
+      <h3>AutoCAD <span class="tool-badge">设计建模</span></h3>
+      <p>画总布置图、型线图与课程图纸，二维基本功。</p>
+      <a class="tool-link" href="https://www.autodesk.com/products/autocad" target="_blank" rel="noopener">访问 ↗</a>
     </div>
   </article>
 
-  <article class="tool-card" data-category="design">
+  <article class="tool-card" data-category="cad">
     <div class="tool-icon">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4l5 5-9 9H6v-5l9-9z"/><path d="M6 18l4-4"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><path d="M4 9h16M9 4v16"/></svg>
     </div>
     <div class="tool-body">
-      <h3>Excalidraw <span class="tool-badge">设计</span></h3>
-      <p>手绘风白板，想不清楚架构的时候先把线画出来。</p>
-      <a class="tool-link" href="https://excalidraw.com" target="_blank" rel="noopener">访问 ↗</a>
+      <h3>SolidWorks <span class="tool-badge">设计建模</span></h3>
+      <p>结构件与舱段的三维建模和装配，出图也方便。</p>
+      <a class="tool-link" href="https://www.solidworks.com" target="_blank" rel="noopener">访问 ↗</a>
     </div>
   </article>
 
-  <article class="tool-card" data-category="design">
+  <article class="tool-card" data-category="sim">
     <div class="tool-icon">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.8"/><path d="M4 17l5-4 3 2.5 3.5-3L20 16"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7c3-3 6-3 9 0s6 3 9 0"/><path d="M3 13c3-3 6-3 9 0s6 3 9 0"/><path d="M3 19c3-3 6-3 9 0s6 3 9 0"/></svg>
     </div>
     <div class="tool-body">
-      <h3>Unsplash <span class="tool-badge">设计</span></h3>
-      <p>找配图的地方，海的照片尤其多，也尤其好看。</p>
-      <a class="tool-link" href="https://unsplash.com" target="_blank" rel="noopener">访问 ↗</a>
+      <h3>ANSYS Fluent <span class="tool-badge">仿真计算</span></h3>
+      <p>船体阻力与流场计算，做网格往往比做后处理更花时间。</p>
+      <a class="tool-link" href="https://www.ansys.com/products/fluids/ansys-fluent" target="_blank" rel="noopener">访问 ↗</a>
     </div>
   </article>
 
-  <article class="tool-card" data-category="ai">
+  <article class="tool-card" data-category="sim">
     <div class="tool-icon">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
     </div>
     <div class="tool-body">
-      <h3>ChatGPT <span class="tool-badge">AI</span></h3>
-      <p>第一个想法都会先丢给它，帮我把模糊的问题问清楚。</p>
-      <a class="tool-link" href="https://chatgpt.com" target="_blank" rel="noopener">访问 ↗</a>
+      <h3>OpenFOAM <span class="tool-badge">仿真计算</span></h3>
+      <p>开源 CFD，适合把算例、网格和脚本一起放进版本管理。</p>
+      <a class="tool-link" href="https://www.openfoam.com" target="_blank" rel="noopener">访问 ↗</a>
     </div>
   </article>
 
-  <article class="tool-card" data-category="ai">
+  <article class="tool-card" data-category="sim">
     <div class="tool-icon">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 8h10M7 12h10M7 16h6"/><rect x="3" y="4" width="18" height="16" rx="4"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19V5M4 19h16"/><path d="M7 15l4-5 3 3 4-7"/></svg>
     </div>
     <div class="tool-body">
-      <h3>Claude <span class="tool-badge">AI</span></h3>
-      <p>长文档与代码审阅的好搭档，语气也让人愿意多聊两句。</p>
-      <a class="tool-link" href="https://claude.ai" target="_blank" rel="noopener">访问 ↗</a>
+      <h3>MATLAB <span class="tool-badge">仿真计算</span></h3>
+      <p>稳性计算、试验数据处理，以及课程作业的快速验证。</p>
+      <a class="tool-link" href="https://www.mathworks.com/products/matlab" target="_blank" rel="noopener">访问 ↗</a>
     </div>
   </article>
 
-  <article class="tool-card" data-category="ai">
+  <article class="tool-card" data-category="code">
     <div class="tool-icon">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3l14 8-6 1.6L10 19 5 3z"/><path d="M13 13l4 7"/></svg>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 9l3 3-3 3M13 15h4"/></svg>
     </div>
     <div class="tool-body">
-      <h3>Cursor <span class="tool-badge">AI</span></h3>
-      <p>带 AI 的编辑器，适合在陌生代码库里快速找到路。</p>
-      <a class="tool-link" href="https://cursor.com" target="_blank" rel="noopener">访问 ↗</a>
+      <h3>Python <span class="tool-badge">编程</span></h3>
+      <p>批量处理试验数据、画图，也给重复劳动写点小工具。</p>
+      <a class="tool-link" href="https://www.python.org" target="_blank" rel="noopener">访问 ↗</a>
     </div>
   </article>
 
-  <article class="tool-card" data-category="productivity">
+  <article class="tool-card" data-category="code">
+    <div class="tool-icon">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l-5 6 5 6M15 6l5 6-5 6"/></svg>
+    </div>
+    <div class="tool-body">
+      <h3>VS Code <span class="tool-badge">编程</span></h3>
+      <p>写脚本、写 LaTeX 和改这个网站的主力编辑器。</p>
+      <a class="tool-link" href="https://code.visualstudio.com" target="_blank" rel="noopener">访问 ↗</a>
+    </div>
+  </article>
+
+  <article class="tool-card" data-category="code">
+    <div class="tool-icon">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="2.5"/><circle cx="6" cy="18" r="2.5"/><circle cx="18" cy="9" r="2.5"/><path d="M6 8.5v7M18 11.5c0 3-3 4-6 4.5"/></svg>
+    </div>
+    <div class="tool-body">
+      <h3>Git / GitHub <span class="tool-badge">编程</span></h3>
+      <p>管理算例、论文和这个网站，也用来备份课程资料。</p>
+      <a class="tool-link" href="https://github.com" target="_blank" rel="noopener">访问 ↗</a>
+    </div>
+  </article>
+
+  <article class="tool-card" data-category="ref">
+    <div class="tool-icon">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2V5z"/><path d="M8 7h7M8 11h7"/></svg>
+    </div>
+    <div class="tool-body">
+      <h3>Zotero <span class="tool-badge">资料效率</span></h3>
+      <p>收集船舶与海战史文献，引用和笔记一起归档。</p>
+      <a class="tool-link" href="https://www.zotero.org" target="_blank" rel="noopener">访问 ↗</a>
+    </div>
+  </article>
+
+  <article class="tool-card" data-category="ref">
     <div class="tool-icon">
       <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg>
     </div>
     <div class="tool-body">
-      <h3>Notion <span class="tool-badge">效率</span></h3>
-      <p>项目、清单与会议记录，全都沉在同一个页面里。</p>
+      <h3>Notion <span class="tool-badge">资料效率</span></h3>
+      <p>课程计划、舰船笔记与资料索引，都沉在同一个页面里。</p>
       <a class="tool-link" href="https://www.notion.so" target="_blank" rel="noopener">访问 ↗</a>
-    </div>
-  </article>
-
-  <article class="tool-card" data-category="productivity">
-    <div class="tool-icon">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12l3 6-9 10L3 10l3-6z"/><path d="M3 10h18M9 4l3 16M15 4l-3 16"/></svg>
-    </div>
-    <div class="tool-body">
-      <h3>Obsidian <span class="tool-badge">效率</span></h3>
-      <p>本地 Markdown 笔记，想法之间的连线自己长出来。</p>
-      <a class="tool-link" href="https://obsidian.md" target="_blank" rel="noopener">访问 ↗</a>
-    </div>
-  </article>
-
-  <article class="tool-card" data-category="productivity">
-    <div class="tool-icon">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h5l-1 8 9-12h-5l1-8z"/></svg>
-    </div>
-    <div class="tool-body">
-      <h3>Raycast <span class="tool-badge">效率</span></h3>
-      <p>一个快捷键打开所有东西，手可以一直放在键盘上。</p>
-      <a class="tool-link" href="https://raycast.com" target="_blank" rel="noopener">访问 ↗</a>
     </div>
   </article>
 </div>
